@@ -9,6 +9,9 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      # Angular 10 uses webpack 4, which needs the legacy OpenSSL provider on modern Node
+      NODE_OPTIONS: --openssl-legacy-provider
     steps:
       - uses: actions/checkout@v4
       - name: Angular Deploy to gh-pages
