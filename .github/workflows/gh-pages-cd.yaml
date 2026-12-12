@@ -10,7 +10,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v4
       - name: Angular Deploy to gh-pages
         uses: AhsanAyaz/angular-deploy-gh-pages-actions@v1.3.1
         with:
