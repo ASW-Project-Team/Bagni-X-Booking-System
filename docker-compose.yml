@@ -1,10 +1,9 @@
-version: '3.1'
-
 services:
   mongodb:
     image: mongo:4.4
     container_name: mongodb
     restart: always
+    # development-only credentials, change them for any real deployment
     environment:
       - MONGO_INITDB_ROOT_USERNAME=admin-user
       - MONGO_INITDB_ROOT_PASSWORD=admin-password

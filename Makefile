@@ -5,11 +5,11 @@ deploy: build up
 
 .PHONY: build
 build:
-	docker-compose build
+	docker compose build
 
 .PHONY: up
 up:
-	docker-compose up
+	docker compose up
 
 .PHONY: clean
 clean: down
@@ -17,15 +17,15 @@ clean: down
 # Stops containers and removes containers, networks, volumes, and images created by up .
 .PHONY: down
 down:
-	docker-compose down
+	docker compose down
 
 .PHONY: stop
 stop:
-	docker-compose stop
+	docker compose stop
 
 .PHONY: rm
 rm:
-	docker-compose rm
+	docker compose rm
 
 
 .PHONY: server-dev
